@@ -3,12 +3,12 @@ entries:
   phonebook-chart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2025-08-27T08:38:35.25191997Z"
+    created: "2025-08-27T08:54:56.578622957Z"
     description: A Helm chart for Kubernetes phonebook app
-    digest: 331b11a15d587ef3f5075c2f11db7eb311da4bc0db733a5812abcce272b97097
+    digest: 2c1b4b2aac1ee6d32ec0f9035e87c99dd213aad33da31ac20490b5436b2c2956
     name: phonebook-chart
     type: application
     urls:
-    - phonebook-chart-0.0.1.tgz
+    - https://raw.githubusercontent.com/macdevopss/phonebook-chart/main/phonebook-chart-0.0.1.tgz
     version: 0.0.1
-generated: "2025-08-27T08:38:35.251300493Z"
+generated: "2025-08-27T08:54:56.578017492Z"
